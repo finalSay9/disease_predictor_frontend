@@ -1,0 +1,137 @@
+.result-card {
+  background: white;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 2px solid;
+}
+
+.result-card.risk-low { border-color: #48bb78; }
+.result-card.risk-medium { border-color: #ed8936; }
+.result-card.risk-high { border-color: #f56565; }
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.result-header h2 {
+  font-size: 1.5rem;
+  color: #2d3748;
+}
+
+.badge {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.badge-low {
+  background-color: #c6f6d5;
+  color: #22543d;
+}
+
+.badge-medium {
+  background-color: #feebc8;
+  color: #7c2d12;
+}
+
+.badge-high {
+  background-color: #fed7d7;
+  color: #742a2a;
+}
+
+.result-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.result-status {
+  padding: 32px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.result-status.disease {
+  background-color: #fed7d7;
+}
+
+.result-status.no-disease {
+  background-color: #c6f6d5;
+}
+
+.status-icon {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.result-status h3 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+  color: #2d3748;
+}
+
+.result-status p {
+  color: #4a5568;
+  font-size: 1.05rem;
+}
+
+.confidence-section {
+  padding: 16px;
+  background: #f7fafc;
+  border-radius: 8px;
+}
+
+.confidence-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 24px;
+  background-color: #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.progress-fill.risk-low {
+  background: linear-gradient(90deg, #48bb78, #38a169);
+}
+
+.progress-fill.risk-medium {
+  background: linear-gradient(90deg, #ed8936, #dd6b20);
+}
+
+.progress-fill.risk-high {
+  background: linear-gradient(90deg, #f56565, #e53e3e);
+}
+
+.disclaimer {
+  padding: 16px;
+  background-color: #fefcbf;
+  border: 1px solid #f6e05e;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #744210;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .result-header {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}
